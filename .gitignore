@@ -1,0 +1,6 @@
+# Configurações locais do Claude Code / editores
+.claude/
+.vscode/
+
+# Metadados do Windows
+*:Zone.Identifier
